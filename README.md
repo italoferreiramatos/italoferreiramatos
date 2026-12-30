@@ -6,7 +6,9 @@
 
 ## 🛠️ Tecnologias e ferramentas
 
-- **Front-end:** HTML, CSS, JavaScript, TypeScript e Angular
+### Conhecimento básico em:
+
+- **Front-end:** HTML, CSS, JavaScript e Angular
 - **Back-end:** Node.js e Express
 - **Banco de dados:** MySQL
 - **Ferramentas:** Git, GitHub e Visual Studio Code
