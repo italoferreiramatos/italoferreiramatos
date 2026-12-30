@@ -35,7 +35,7 @@ Projeto acadêmico desenvolvido em equipe utilizando HTML, CSS e JavaScript, sem
 
 Projeto Integrador desenvolvido em equipe como parte do curso de ADS, com Angular, TypeScript, Node.js, Express e MySQL.
 
-**Minha contribuição:** participei do planejamento das páginas e funcionalidades, da estrutura visual e estilização das interfaces, da implementação de recursos de segurança para senhas e da integração entre o front-end e a API. Também utilizei ferramentas de IA generativa como apoio ao aprendizado, implementação e depuração durante o desenvolvimento.
+**Minha contribuição:** participei do planejamento das páginas e funcionalidades, da estrutura visual e estilização das interfaces, da implementação de recursos de segurança para senhas e da integração entre o front-end e a API. Também utilizei ferramentas de IA generativa (nos dois projetos), como apoio ao aprendizado, implementação e depuração durante o desenvolvimento.
 
 🔗 [Acessar repositório](https://github.com/Caio-Almeida-P/Projeto-Integrador-2-Semestre-ADS)
 
