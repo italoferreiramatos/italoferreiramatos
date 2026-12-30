@@ -15,6 +15,10 @@
 
 ### 🛒 E-commerce — Bento Grid Design
 
+<p align="center">
+  <img src="./Projeto_Bento_Grid.png" width="700" alt="Projeto E-commerce Bento Grid">
+</p>
+
 Projeto acadêmico desenvolvido em equipe utilizando HTML, CSS e JavaScript, sem frameworks.
 
 **Minha contribuição:** participei do planejamento visual, da organização das atividades de estilização e do desenvolvimento da interface. Também trabalhei com CSS Grid e contribuí para funcionalidades como pesquisa de produtos, navegação, carrinho com LocalStorage e simulação de pagamento via Pix.
@@ -22,6 +26,10 @@ Projeto acadêmico desenvolvido em equipe utilizando HTML, CSS e JavaScript, sem
 🔗 [Acessar repositório](https://github.com/italoferreiramatos/Projeto-Final---PW)
 
 ### 💻 E-commerce Full Stack — Angular
+
+<p align="center">
+  <img src="./Projeto_Angular.png" width="700" alt="Projeto E-commerce Angular">
+</p>
 
 Projeto Integrador desenvolvido em equipe como parte do curso de ADS, com Angular, TypeScript, Node.js, Express e MySQL.
 
