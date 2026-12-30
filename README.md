@@ -46,5 +46,5 @@ Busco uma oportunidade de estágio em desenvolvimento de software ou desenvolvim
 ## 📫 Contato
 
 - **E-mail:** italo.ferreira.matos@gmail.com
-- **LinkedIn:** [Ítalo Ferreira](www.linkedin.com/in/ítalo-ferreira-380505352)
+- **LinkedIn:** [Ítalo Ferreira](https://www.linkedin.com/in/%C3%ADtalo-ferreira-380505352/)
 - **GitHub:** [italoferreiramatos](https://github.com/italoferreiramatos)
